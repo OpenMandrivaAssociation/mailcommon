@@ -6,7 +6,7 @@
 %define devname %mklibname KPim6MailCommon -d
 
 Name: mailcommon
-Version:	26.08.3
+Version:	26.12.0
 %define is_beta %(if test `echo %{version} |cut -d. -f3` -ge 70; then echo -n 1; else echo -n 0; fi)
 %if %{is_beta}
 %define ftpdir unstable
@@ -76,6 +76,7 @@ BuildRequires: xsltproc
 # For QCH format docs
 BuildRequires: doxygen
 BuildRequires: qt6-qttools-assistant
+BuildRequires:	cmake(KF6TextAddonsWidgets)
 %rename plasma6-mailcommon
 
 BuildSystem:	cmake
