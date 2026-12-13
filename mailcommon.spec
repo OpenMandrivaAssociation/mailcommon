@@ -115,6 +115,7 @@ Development files (Headers etc.) for %{name}.
 %files -n %{libname}
 %{_libdir}/*.so.*
 %{_libdir}/qt6/plugins/designer/mailcommon6widgets.so
+%{_libdir}/qt6/qml/org/kde/mailcommon
 
 %files -n %{devname}
 %{_includedir}/*
